@@ -1,0 +1,23 @@
+name: Stop times
+# Every Monday, turn the last four weeks of stop arrivals into stop-times.json,
+# which the Bussin app downloads to time trips planned from the timetable.
+on:
+  schedule:
+    - cron: "30 9 * * 1"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest test_collect
+      - run: python3 aggregate.py
+      - run: |
+          git config user.name "bussin-collector"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stop-times.json
+          git commit -m "stop times $(date -u +%F)" || echo "no change"
+          git pull -q --rebase
+          git push
