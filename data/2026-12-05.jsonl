@@ -1,3 +1,7 @@
 {"ts": "2026-12-05T04:44:58+00:00", "routeId": "74768", "route": "Route E", "bus": "2146", "riders": 0, "capacity": 64, "lat": "40.742000650", "lng": "-73.977996667", "outOfService": 0, "outdated": 0}
 {"ts": "2026-12-05T04:44:58+00:00", "routeId": "74769", "route": "Route A", "bus": "2145", "riders": 13, "capacity": 64, "lat": "40.693544800", "lng": "-73.987025300", "outOfService": 0, "outdated": 0}
 {"ts": "2026-12-05T13:52:01+00:00", "routeId": "74769", "route": "Route A", "bus": "2146", "riders": 1, "capacity": 64, "lat": "40.755700533", "lng": "-74.033406867", "outOfService": 0, "outdated": 0}
+{"ts": "2026-12-05T21:46:58+00:00", "routeId": "74769", "route": "Route A", "bus": "2146", "riders": 18, "capacity": 64, "lat": "40.721533433", "lng": "-73.999990250", "outOfService": 0, "outdated": 0}
+{"ts": "2026-12-05T21:46:58+00:00", "routeId": "74769", "route": "Route A", "bus": "2145", "riders": 59, "capacity": 64, "lat": "40.708823500", "lng": "-73.991525300", "outOfService": 0, "outdated": 0}
+{"ts": "2026-12-05T21:46:58+00:00", "routeId": "74774", "route": "Route W", "bus": "2147", "riders": 0, "capacity": 64, "lat": "40.740685500", "lng": "-73.983835100", "outOfService": 0, "outdated": 0}
+{"ts": "2026-12-05T21:46:58+00:00", "routeId": "74773", "route": "Route G", "bus": "2150", "riders": 34, "capacity": 64, "lat": "40.731340000", "lng": "-73.994288100", "outOfService": 0, "outdated": 0}
