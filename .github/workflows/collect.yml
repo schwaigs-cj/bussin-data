@@ -1,19 +1,29 @@
 name: Collect ridership
+# One run watches the buses for 5 h 45 min, then starts the next run, so
+# collection is close to continuous. The cron is a backup that restarts the
+# chain if a run fails. Only one run at a time: a new one waits its turn.
+# To stop collecting, disable this workflow in the Actions tab.
 on:
   schedule:
-    - cron: "*/15 * * * *"   # GitHub batches scheduled runs; expect ~15-25 min gaps
+    - cron: "7 */3 * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
+  actions: write        # to start the next run
+concurrency:
+  group: collector
+  cancel-in-progress: false
 jobs:
   collect:
     runs-on: ubuntu-latest
+    timeout-minutes: 358
     steps:
       - uses: actions/checkout@v4
-      - run: python3 collect.py
       - run: |
           git config user.name "bussin-collector"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          git commit -m "collect $(date -u +%FT%TZ)" || echo "no new rows"
-          git push
+      - run: python3 collect.py --minutes 345
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run collect.yml --ref main
