@@ -5,3 +5,4 @@
 {"ts": "2026-12-18T02:04:58+00:00", "routeId": "74768", "route": "Route E", "bus": "2148", "riders": 3, "capacity": 64, "lat": "40.734411800", "lng": "-73.989486000", "outOfService": 0, "outdated": 0}
 {"ts": "2026-12-18T02:04:58+00:00", "routeId": "74769", "route": "Route A", "bus": "2150", "riders": 0, "capacity": 64, "lat": "40.755176300", "lng": "-74.033936100", "outOfService": 0, "outdated": 0}
 {"ts": "2026-12-18T02:04:58+00:00", "routeId": "74770", "route": "Route B", "bus": "2192", "riders": 0, "capacity": 64, "lat": "40.721534685", "lng": "-74.000084858", "outOfService": 0, "outdated": 0}
+{"ts": "2026-12-18T08:18:34+00:00", "routeId": "74768", "route": "Route E", "bus": "2146", "riders": 15, "capacity": 64, "lat": "40.755329117", "lng": "-74.033836500", "outOfService": 0, "outdated": 0}
