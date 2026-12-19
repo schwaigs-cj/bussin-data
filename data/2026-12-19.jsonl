@@ -1,0 +1,3 @@
+{"ts": "2026-12-19T02:29:56+00:00", "routeId": "74768", "route": "Route E", "bus": "2146", "riders": 11, "capacity": 64, "lat": "40.729287417", "lng": "-73.993544067", "outOfService": 0, "outdated": 0}
+{"ts": "2026-12-19T02:29:56+00:00", "routeId": "74770", "route": "Route B", "bus": "2148", "riders": 20, "capacity": 64, "lat": "40.729331100", "lng": "-73.993491100", "outOfService": 0, "outdated": 0}
+{"ts": "2026-12-19T02:29:56+00:00", "routeId": "74769", "route": "Route A", "bus": "2119", "riders": 12, "capacity": 64, "lat": "40.720445600", "lng": "-73.999900000", "outOfService": 0, "outdated": 0}
